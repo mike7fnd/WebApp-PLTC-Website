@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@import "./styles/theme.css";
+
+/* Keep any existing Tailwind usage; theme variables provide Airbnb-inspired tokens */
